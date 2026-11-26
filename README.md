@@ -23,8 +23,7 @@ I'm an economist at **Mekelle University** (Department of Economics, College of 
 | [llm-econ-pipeline](https://github.com/abrhamgs3/llm-econ-pipeline) | LLM-assisted text annotation → econometric bias correction pipeline (offline demo, pytest-covered). |
 | [llm-sentiment-pipeline](https://github.com/abrhamgs3/llm-sentiment-pipeline) | LLM sentiment annotation → econometric bias correction (Financial PhraseBank, pytest-covered). |
 | [eth-poverty-satellite-mapping](https://github.com/abrhamgs3/eth-poverty-satellite-mapping) | GPS-jitter and noisy-label diagnostics for satellite-based poverty mapping in Ethiopia. |
-| [dataflow-analytic](https://github.com/abrhamgs3/dataflow-analytic) | Analytics engineering with dbt — scheduled runs and tests in CI. |
-
+| [econ-ai-dml](https://github.com/abrhamgs3/econ-ai-dml) | Double machine learning (EconML) for causal inference, with a Streamlit app to run it on your own data. |
 My recurring thread: **measurement error in development data** — and how to fix it before it poisons the estimates.
 
 ## Toolbox
@@ -35,7 +34,7 @@ My recurring thread: **measurement error in development data** — and how to fi
 
 ## Currently
 
-- Building out the roadmap: advanced SQL at scale, applied ML, MLOps, GenAI depth
+- Building out: advanced SQL at scale, applied ML, MLOps, GenAI depth
 - Writing up existing research in production-grade Python
 - Open to economist and data scientist roles in the DC / DMV area
 
