@@ -2,7 +2,7 @@
 
 **Economist × Data Scientist** — Environmental and development economics, with production-grade Python.
 
-I'm an economist at **Mekelle University** (Department of Economics, College of Business and Economics, Ethiopia), affiliated with the **Norwegian University of Life Sciences (NMBU)**. My research centers on agricultural and development economics - market participation, poverty measurement, and environmental impacts. I'm on the job market for **economist and data scientist roles in the DC / DMV area**.
+I'm an economist at **Mekelle University** (Department of Economics, College of Business and Economics, Ethiopia), affiliated with the **Norwegian University of Life Sciences (NMBU)**. My research centers on empirical economics - market participation, poverty measurement, and environmental impacts. I'm on the job market for **economist and data scientist roles in the DC / DMV area**.
 
 🌐 [abrhamgs3.github.io](https://abrhamgs3.github.io) — my personal site
 
